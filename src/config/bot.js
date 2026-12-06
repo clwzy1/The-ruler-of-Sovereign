@@ -23,8 +23,8 @@ export const botConfig = {
     // 5 = Competing
     activities: [
       {
-        name: "Blox Fruits", // required by Discord API, not shown in the client
-        state: "Blox Fruits",     // this is what people actually see
+        name: "discord.gg/Sovereign", // required by Discord API, not shown in the client
+        state: "Sovereign",     // this is what people actually see
         type: 4,               // Custom
       },
     ],
