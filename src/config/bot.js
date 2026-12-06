@@ -25,7 +25,7 @@ export const botConfig = {
       {
         name: "Blox Fruits", // required by Discord API, not shown in the client
         state: "Blox Fruits",     // this is what people actually see
-        type: 0,               // Custom
+        type: 4,               // Custom
       },
     ],
   },
